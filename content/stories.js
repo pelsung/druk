@@ -19,14 +19,5 @@ window.DRUK_STORIES = [
     "excerpt": "What I learned about Loneliness during a home visit",
     "image": "images/loneliness.jpg",
     "category": "My experience during home visit"
-  },
-  {
-    "slug": "what-we-learned",
-    "title": "What we learned",
-    "date": "2026-10-02",
-    "author": "sabika",
-    "excerpt": "Our field visit to palliative care was an emotional and meaningful experience. Before the visit, we had a limited understanding of what palliative care involved. Listening to the…",
-    "image": "images/what-we-learned.jpg",
-    "category": "Palliative Care"
   }
 ];
