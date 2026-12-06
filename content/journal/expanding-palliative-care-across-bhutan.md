@@ -5,6 +5,7 @@ date: "2026-09-15"
 image: "images/blog2.jpeg"
 imageAlt: "The team meeting around a desk with a laptop during the visit."
 excerpt: "Palliative care already runs in 15 districts. Reaching the rest will take volunteers, caregivers, and a training programme the team is about to join."
+status: "draft"
 ---
 
 This morning, **Ranjit Balaji, Thinley Dorji, and Rinzin Seldon** met with **Mr. Sonam Wangchuk, Project Officer of the Cancer Program**, to learn more about the current state of palliative care services in Bhutan and the opportunities to strengthen and expand them.
