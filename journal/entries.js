@@ -65,14 +65,6 @@ window.DRUK_ENTRIES = [
     "image": "images/meeting-the-program-officer-of-cancer-control-program.jpg"
   },
   {
-    "slug": "expanding-palliative-care-across-bhutan",
-    "title": "Expanding Palliative Care Across Bhutan",
-    "date": "2026-09-15",
-    "author": "Druk.help",
-    "excerpt": "Palliative care already runs in 15 districts. Reaching the rest will take volunteers, caregivers, and a training programme the team is about to join.",
-    "image": "images/blog2.jpeg"
-  },
-  {
     "slug": "field-visits-to-homes-of-care-receivers",
     "title": "Field visits to homes of care receivers",
     "date": "2026-09-02",
