@@ -5,6 +5,7 @@ category: "My experience during home visit"
 date: "2026-10-05"
 image: "images/loneliness.jpg"
 imageAlt: "patient home visit"
+status: "draft"
 ---
 
 What I learned about Loneliness during a home visit
