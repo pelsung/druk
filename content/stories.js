@@ -10,14 +10,4 @@
    put a Markdown file in content/stories/ and run node journal/sync.mjs.
    ========================================================================== */
 
-window.DRUK_STORIES = [
-  {
-    "slug": "loneliness",
-    "title": "Loneliness",
-    "date": "2026-10-05",
-    "author": "Sonam Rinchen",
-    "excerpt": "What I learned about Loneliness during a home visit",
-    "image": "images/loneliness.jpg",
-    "category": "My experience during home visit"
-  }
-];
+window.DRUK_STORIES = [];
